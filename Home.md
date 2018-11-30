@@ -1,10 +1,13 @@
 Welcome to the Veebileht wiki!
 
 Mis on meie veebilehe eesmärk?
+Meie veebilehe eesmärk on tutvustada meeme.
 
 Meie tiimis on: Hain Zuppur, Karl Taal, Oliver-Erik Suik
 
 Tööjaotus:
 * Hain
-* Karl
+* Karl - 3 tab'i(sisaldas HTML, CSS ja javascripti), video, tausta kujundus, failide asukohtade organiseerimine.
 * Oliver
+
+Raskusi ei esinenud, kõik info oli kergesti ja kiirelt internetist kättesaadav.
