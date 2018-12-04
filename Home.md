@@ -6,7 +6,7 @@ Meie veebilehe eesmärk on tutvustada meeme.
 Meie tiimis on: Hain Zuppur, Karl Taal, Oliver-Erik Suik
 
 Tööjaotus:
-* Hain
+* Hain - tegin esilehe ja kujundasin esilehe
 * Karl - 3 tab'i(sisaldas HTML, CSS ja javascripti), video, tausta kujundus, failide asukohtade organiseerimine.
 * Oliver
 
