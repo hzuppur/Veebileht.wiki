@@ -7,7 +7,7 @@ Meie tiimis on: Hain Zuppur, Karl Taal, Oliver-Erik Suik
 
 Tööjaotus:
 * Hain - tegin esilehe ja kujundasin esilehe
-* Karl - 4 tab'i(sisaldas HTML, CSS ja javascripti), video.
+* Karl - 4 tab'i, video, kujundamine.
 * Oliver-Erik - veebilehe sisu (tekst, pildid)
 
 Raskusi ei esinenud, kõik info oli kergesti ja kiirelt internetist kättesaadav.
