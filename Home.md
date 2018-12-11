@@ -14,6 +14,6 @@ Tööjaotus:
 Raskusi ei esinenud, kõik info oli kergesti ja kiirelt internetist kättesaadav.
 
 Veebilehe projekti tehes õppisime:
-* Hain - õppisin git´i kasutama ja rohkem htmli, css´i ja javascripti kasutama.
+* Hain - õppisin git´i, htmli, css´i ja javascripti rohkem kasutama.
 * Karl -
 * Oliver-Erik - 
