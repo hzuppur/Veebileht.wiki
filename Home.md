@@ -1,5 +1,6 @@
 Welcome to the Veebileht wiki!
 
+
 Mis on meie veebilehe eesmärk?
 Meie veebilehe eesmärk on tutvustada meeme.
 
@@ -11,3 +12,8 @@ Tööjaotus:
 * Oliver-Erik - veebilehe sisu (tekst, pildid)
 
 Raskusi ei esinenud, kõik info oli kergesti ja kiirelt internetist kättesaadav.
+
+Veebilehe projekti tehes õppisime:
+* Hain - õppisin git´i kasutama ja rohkem htmli, css´i ja javascripti kasutama.
+* Karl -
+* Oliver-Erik - 
